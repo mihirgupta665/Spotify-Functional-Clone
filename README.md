@@ -7,7 +7,7 @@ This project demonstrates real-world frontend engineering concepts such as playl
 
 ##  Live Demo
 🔗 Live App: https://your-render-link.onrender.com  
-🔗 GitHub Repository: https://github.com/your-username/spotify-web-player
+🔗 GitHub Repository: [https://github.com/mihirgupta665/spotify-web-player](https://github.com/mihirgupta665/Spotify-Functional-Clone)
 
 ---
 
