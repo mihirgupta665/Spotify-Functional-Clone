@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="64" height="64" fill="none">
+  <defs>
+    <!-- Gradient for speaker and waves -->
+    <linearGradient id="glowGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4ecd"/>
+      <stop offset="100%" stop-color="#4be7ff"/>
+    </linearGradient>
+
+    <!-- White glow effect -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#ffffff" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Speaker box -->
+  <path d="M8 10L10 10L12.5 8V16L10 14H8V10Z"
+    fill="url(#glowGradient)"
+    stroke="url(#glowGradient)"
+    stroke-width="1.5"
+    stroke-linejoin="round"
+    filter="url(#glow)" />
+
+  <!-- Sound wave 1 -->
+  <path d="M14 11.2C14.5 11.7 14.5 12.3 14 12.8"
+    stroke="url(#glowGradient)"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    filter="url(#glow)" />
+
+  <!-- Sound wave 2 -->
+  <path d="M15.2 10C16.2 11.1 16.2 12.9 15.2 14"
+    stroke="url(#glowGradient)"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    filter="url(#glow)" />
+
+  <!-- Sound wave 3 -->
+  <path d="M16.5 8.7C18 10.3 18 13.7 16.5 15.3"
+    stroke="url(#glowGradient)"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    filter="url(#glow)" />
+</svg>
